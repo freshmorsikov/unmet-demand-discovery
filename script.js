@@ -14,6 +14,20 @@ const searchText = document.querySelector('.search-text');
 const opportunity = document.querySelector('.opportunity');
 const results = [...document.querySelectorAll('.result-card')];
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const trend = document.querySelector('.trend');
+const trendChange = (Number(trend.dataset.end) - Number(trend.dataset.start)) / Number(trend.dataset.start);
+trend.dataset.direction = trendChange <= -0.1 ? 'down' : trendChange >= 0.1 ? 'up' : 'stable';
+const opportunityScore = document.querySelector('.opportunity-score');
+const scoreValue = Number(opportunityScore.dataset.score);
+opportunityScore.dataset.level = scoreValue < 6 ? 'low' : scoreValue < 8 ? 'medium' : 'high';
+const now = new Date();
+const trendDates = [new Date(now.getFullYear(), now.getMonth() - 6, 1), new Date(now.getFullYear(), now.getMonth(), 1)];
+const monthFormatter = new Intl.DateTimeFormat('en', { month: 'short', year: 'numeric' });
+document.querySelectorAll('.chart-labels time').forEach((label, index) => {
+  const date = trendDates[index];
+  label.dateTime = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`;
+  label.textContent = monthFormatter.format(date);
+});
 let run = 0;
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
