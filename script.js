@@ -12,6 +12,10 @@ const searchCounts = [156, 243, 189, 317, 128, 204, 175];
 const searchLabel = document.querySelector('.search-label');
 const searchText = document.querySelector('.search-text');
 const opportunity = document.querySelector('.opportunity');
+opportunity.addEventListener('click', event => {
+  if (event.target.closest('a') || window.getSelection().toString()) return;
+  window.location.href = opportunity.querySelector('.result-details a').href;
+});
 const results = [...document.querySelectorAll('.result-card')];
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const trend = document.querySelector('.trend');
