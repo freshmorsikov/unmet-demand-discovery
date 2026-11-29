@@ -25,7 +25,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp index.html details.html refund-details.html favicon.svg styles.css script.js cases.json _site/
+          cp index.html details.html favicon.svg styles.css script.js cases.json _site/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
