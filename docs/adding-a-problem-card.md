@@ -24,7 +24,7 @@ Copy the subscription record, replace the content, and place it where you want t
 | Field | What to enter |
 | --- | --- |
 | `title`, `subtitle` | The same task and one-sentence explanation appear on the card and the detail page. |
-| `requests` | List objects in playback order, for example `{"query": "where do I cancel this subscription", "count": 197}`. The animation types the query and shows “197 searching”. The detail page lists the same query. |
+| `requests` | List objects in playback order, for example `{"query": "where do I cancel this subscription", "count": 197}`. The animation types the query and shows “197 searching”. Omit `count` when a per-query count is unavailable. The detail page lists the same query. |
 | `search`, `ai_requests` | Current monthly volumes. Use full counts or compact values such as `"556K"` and `"3.4M"`. Each value also supplies the right endpoint of its chart line. |
 | `history` | Always include `start_date` and `end_date` as `YYYY-MM-DD`, with the start earlier than the end. Put earlier, evenly spaced counts in the `search` and `ai_requests` arrays, oldest first. The first sample falls on `start_date` and the current demand falls on `end_date`. Both lines share one scale. |
 | `score` | Enter a JSON number from 0 to 10. The card displays one decimal place. Explain how the value was chosen in the details. |
