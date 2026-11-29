@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "title": "Finding information in screenshots",
+      "subtitle": "People struggle to find and organize screenshots.",
+      "requests": [
+        {"query": "How to find a specific screenshot among thousands", "count": 156},
+        {"query": "How to automatically organize screenshots", "count": 243},
+        {"query": "App to search screenshots by content", "count": 189},
+        {"query": "How to search screenshots by text", "count": 317},
+        {"query": "How to find an old screenshot on my phone", "count": 128},
+        {"query": "Best way to organize screenshots automatically", "count": 204},
+        {"query": "Find a screenshot without scrolling through photos", "count": 175}
+      ],
+      "search": "556K",
+      "ai_requests": "184K",
+      "history": {
+        "start_date": "2026-05-01",
+        "end_date": "2026-11-01",
+        "search": [320000, 296000, 336000, 441000, 278000, 335000, 392000, 418000, 486000, 514000, 452000, 574000],
+        "ai_requests": [80000, 88000, 77000, 86000, 130000, 113000, 109000, 144000, 122000, 156000, 150000, 173000]
+      },
+      "score": 9.8,
+      "details": [
+        {
+          "heading": "Demand and opportunity score",
+          "paragraphs": [
+            "The demand figures, trend, and opportunity score are illustrative. The example requests describe ways people might look for a saved screenshot."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Checking the status of a U.S. federal tax refund",
+      "subtitle": "U.S. taxpayers struggle to tell whether the IRS has processed their return, why their refund is delayed, and what to do if the IRS says it sent the money but it hasn’t arrived.",
+      "requests": [
+        {"query": "where’s my refund", "count": 284},
+        {"query": "how do i check my federal tax refund status", "count": 196},
+        {"query": "how long after filing will i get my tax refund", "count": 327},
+        {"query": "irs refund says still processing what does that mean", "count": 158},
+        {"query": "irs says refund sent but it’s not in my bank account", "count": 241},
+        {"query": "why is my tax refund taking longer than last year", "count": 173},
+        {"query": "I filed a month ago and still haven’t gotten my refund. Should I wait or call the IRS?", "count": 302}
+      ],
+      "search": "3.4M",
+      "ai_requests": "2.1M",
+      "history": {
+        "start_date": "2026-05-01",
+        "end_date": "2026-11-01",
+        "search": [2200000, 2170000, 2130000, 2060000, 1970000, 1910000, 1890000, 1880000, 1860000, 1830000, 1800000, 1770000, 1760000, 1750000, 1750000, 1750000, 1760000, 1780000, 1810000, 1860000, 2040000, 2300000, 3100000, 3880000],
+        "ai_requests": [1300000, 1270000, 1250000, 1240000, 1240000, 1240000, 1240000, 1240000, 1250000, 1250000, 1260000, 1260000, 1250000, 1260000, 1260000, 1270000, 1270000, 1280000, 1310000, 1350000, 1410000, 1490000, 1600000, 1800000]
+      },
+      "score": 5.0,
+      "details": [
+        {
+          "heading": "Demand and popularity",
+          "paragraphs": [
+            "“Where’s my refund” had an estimated 3.4 million U.S. Google searches per month in the 12 months covered by a February 2026 analysis. The six-month chart is illustrative, and the AI requests figure was supplied for this example. The IRS refund tracker recorded 299 million visits during the 2024 filing season, 317 million in 2025, and 346 million in 2026, through comparable April cutoffs. Visits can include repeat checks."
+          ],
+          "sources": [
+            {"label": "Search estimates", "url": "https://explodingtopics.com/blog/top-google-questions"},
+            {"label": "2024–25 filing seasons", "url": "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2025/06/JRC26_SAO_ReviewFiling.pdf"},
+            {"label": "2026 filing season", "url": "https://www.irs.gov/newsroom/national-taxpayer-advocate-issues-2026-mid-year-report-to-congress"}
+          ]
+        },
+        {
+          "heading": "Opportunity score",
+          "show_score": true,
+          "paragraphs": [
+            "This illustrative score assesses a paid standalone tracker. The IRS already offers free tracking and alerts. It updates refund status once a day, so a paid app using the same data has little room to deliver updates faster. Most refunds arrive within 21 days, which limits the time people need a tracker.",
+            "The score averages four equally weighted judgments. Demand scored 9, growth 7, room to improve on free tracking 2, and value between filing seasons 2."
+          ],
+          "sources": [
+            {"label": "Refund timing and alerts", "url": "https://www.irs.gov/newsroom/tax-return-filed-here-are-ways-to-check-the-status-of-a-tax-refund"},
+            {"label": "Update frequency", "url": "https://www.irs.gov/individuals/get-ready-to-file-your-taxes"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Finding where to cancel a subscription",
+      "subtitle": "Subscribers see a recurring charge on their statement but can’t tell which account to open or which company to contact.",
+      "requests": [
+        {"query": "where do I cancel this subscription", "count": 197},
+        {"query": "subscription charge not showing in Google Play", "count": 140},
+        {"query": "which Apple account did I use for this subscription", "count": 169},
+        {"query": "how can I tell who bills me for this app", "count": 251},
+        {"query": "where can I find the receipt for my subscription", "count": 281},
+        {"query": "the app says to cancel in the store but my list is empty", "count": 275},
+        {"query": "I can see the charge on my statement. How do I find where to cancel before it renews?", "count": 204}
+      ],
+      "search": "330K",
+      "ai_requests": "117K",
+      "history": {
+        "start_date": "2026-05-01",
+        "end_date": "2026-11-01",
+        "search": [308000, 321000, 309000, 342000, 338000, 349000],
+        "ai_requests": [88000, 74000, 85000, 93000, 94000, 115000]
+      },
+      "score": 2.4,
+      "details": [
+        {
+          "heading": "Where subscribers get stuck",
+          "paragraphs": [
+            "A Sportsnet subscriber reported that the service directed them to Google to cancel, but their Google account showed no subscriptions.",
+            "Google suggests finding the receipt to identify which account holds the subscription. Apple also suggests checking the card statement to identify the billing company when an Apple receipt is missing."
+          ],
+          "sources": [
+            {"label": "Subscriber report", "url": "https://support.google.com/googleplay/thread/447167136/canceling-subscription-but-not-showing-in-subscription-panel?hl=en"},
+            {"label": "Google Play Help", "url": "https://support.google.com/googleplay/answer/9818348?hl=en"},
+            {"label": "Apple Support", "url": "https://support.apple.com/en-us/118428"}
+          ]
+        },
+        {
+          "heading": "Opportunity score",
+          "show_score": true,
+          "paragraphs": [
+            "The monthly search and AI volumes, six-month trend, and opportunity score were generated at random to illustrate the card."
+          ]
+        }
+      ]
+    }
+  ]
+}

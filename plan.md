@@ -52,6 +52,9 @@ Show how multiple ways of describing a need become one understandable problem an
 5. **Inspect:** Finish with **Worth investigating** and an **Explore the evidence** action. The action opens a real example or scrolls to a detailed evidence panel.
 
 **Opportunity card**
+
+Add and update records in [cases.json](cases.json). The [problem card guide](docs/adding-a-problem-card.md) covers research, title and subtitle, example demand, chart data, and scoring.
+
 - Present the cases in a carousel. Let visitors switch between cases with left and right chevron controls, using a horizontal slide transition. Wrap from the last case to the first and from the first case to the last.
 - Give every case card the same design and dimensions, including layout, typography, spacing, metric headings and subtitles, chart styling, and controls. Apply future design changes consistently to all cases while allowing each case to have its own content and evidence.
 - Title: **Finding information in screenshots**.

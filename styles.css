@@ -1,5 +1,6 @@
 :root { color-scheme: light; font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #171817; background: #fff; -webkit-font-smoothing: antialiased; }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body { margin: 0; }
 button { font: inherit; }
 .hero { min-height: 100svh; display: flex; flex-direction: column; align-items: center; padding: clamp(3rem, 8vh, 6rem) 1.5rem 2rem; }
@@ -39,8 +40,7 @@ h2 { font-size: clamp(1.15rem, 2vw, 1.5rem); letter-spacing: -.025em; margin: .4
   overflow-clip-margin: .75rem;
 }
 .case-viewport > .opportunity { grid-area: 1 / 1; }
-#screenshot-opportunity[inert] { transform: translateX(var(--case-offset, calc(-100% - 1rem))); }
-#refund-opportunity[inert] { transform: translateX(var(--case-offset, calc(100% + 1rem))); }
+.case-viewport > .opportunity[inert] { transform: translateX(var(--case-offset, calc(100% + 1rem))); }
 .opportunity.preparing { transition: none; }
 .case-switch {
   position: absolute;
@@ -104,8 +104,9 @@ details p { color: #697166; line-height: 1.5; font-size: .9rem; }
   box-shadow: 0 4px 12px #293b1c05;
   transform: translateX(0);
   transition: transform .4s cubic-bezier(.22, .61, .36, 1);
+  cursor: pointer;
 }
-#screenshot-opportunity { cursor: pointer; }
+.case-message { color: #525b50; line-height: 1.5; }
 .results-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 1.25rem; }
 .results-heading h2 { margin: .5rem 0; font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
 .results-heading p, .result-card p { margin: 0; color: #697166; line-height: 1.5; font-size: .85rem; }
