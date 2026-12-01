@@ -19,18 +19,19 @@ The bold endpoints are the figures displayed under **Demand**. The screenshot ca
 
 ## Fill in the JSON record
 
-Copy the subscription record, replace the content, and place it where you want the card to appear.
+Copy an existing record, replace the content, and place it where you want the card to appear.
 
 | Field | What to enter |
 | --- | --- |
 | `title`, `subtitle` | The same task and one-sentence explanation appear on the card and the detail page. |
+| `illustrative` | Set to `true` to label the card’s figures as illustrative. |
 | `requests` | List objects in playback order, for example `{"query": "where do I cancel this subscription", "count": 197}`. The animation types the query and shows “197 searching”. Omit `count` when a per-query count is unavailable. The detail page lists the same query. |
 | `search`, `ai_requests` | Current monthly volumes. Use full counts or compact values such as `"556K"` and `"3.4M"`. Each value also supplies the right endpoint of its chart line. |
 | `history` | Always include `start_date` and `end_date` as `YYYY-MM-DD`, with the start earlier than the end. Put earlier, evenly spaced counts in the `search` and `ai_requests` arrays, oldest first. The first sample falls on `start_date` and the current demand falls on `end_date`. Both lines share one scale. |
 | `score` | Enter a JSON number from 0 to 10. The card displays one decimal place. Explain how the value was chosen in the details. |
 | `details` | Add sections with a `heading`, a list of `paragraphs`, and optional `sources` containing `label` and `url`. Set `show_score` to `true` on the score section to display the same score as the card. The renderer appends the example requests automatically. |
 
-For example, the subscription card uses this complete history. Its current demand of 330K searches and 117K AI requests supplies the November endpoints.
+For example, the subscription card shown below used this complete history. Its demand figures of 330K searches and 117K AI requests supplied the November endpoints.
 
 ```json
 {
@@ -49,7 +50,7 @@ The subtitle names the two things the subscriber may need to identify. Google su
 
 ![Subscription example with 330K monthly searches, 117K monthly AI requests, a chart from May through November 2026, and a score of 2.4 out of 10. All figures are illustrative.](subscription-card.png)
 
-The image shows the November 2026 example. These are the counts plotted in its chart. The blue and purple lines take their last values from the same fields as the demand panel. [Open the card](../index.html?case=3) · [Read the details and seven example requests](../details.html?case=3)
+The image shows the November 2026 example. These are the counts plotted in its chart. The blue and purple lines take their last values from the same fields as the demand panel.
 
 | Requests per month | May | Jun | Jul | Aug | Sep | Oct | Nov |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

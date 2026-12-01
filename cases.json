@@ -78,44 +78,44 @@
       ]
     },
     {
-      "title": "Finding where to cancel a subscription",
-      "subtitle": "Subscribers see a recurring charge on their statement but can’t tell which account to open or which company to contact.",
+      "title": "Matching implemented interfaces with design layouts",
+      "subtitle": "Product designers need to spot where the live interface differs from the approved design and decide which differences need fixing.",
+      "illustrative": true,
       "requests": [
-        {"query": "where do I cancel this subscription", "count": 197},
-        {"query": "subscription charge not showing in Google Play", "count": 140},
-        {"query": "which Apple account did I use for this subscription", "count": 169},
-        {"query": "how can I tell who bills me for this app", "count": 251},
-        {"query": "where can I find the receipt for my subscription", "count": 281},
-        {"query": "the app says to cancel in the store but my list is empty", "count": 275},
-        {"query": "I can see the charge on my statement. How do I find where to cancel before it renews?", "count": 204}
+        {"query": "compare a live website to a Figma design"},
+        {"query": "how to check if a shipped UI matches the design"},
+        {"query": "tool to highlight differences between a screenshot and a mockup"},
+        {"query": "how to check spacing and typography in a live app"},
+        {"query": "design QA checklist for desktop and mobile layouts"},
+        {"query": "how to prioritize visual bugs after release"},
+        {"query": "mobile checkout layout differs from Figma"}
       ],
-      "search": "330K",
-      "ai_requests": "117K",
+      "search": "44K",
+      "ai_requests": "27K",
       "history": {
         "start_date": "2026-05-01",
         "end_date": "2026-11-01",
-        "search": [308000, 321000, 309000, 342000, 338000, 349000],
-        "ai_requests": [88000, 74000, 85000, 93000, 94000, 115000]
+        "search": [39000, 44000, 46000, 45000, 42000, 45000],
+        "ai_requests": [10000, 11000, 13000, 16000, 19000, 23000]
       },
-      "score": 2.4,
+      "score": 8.7,
       "details": [
         {
-          "heading": "Where subscribers get stuck",
+          "heading": "Where the live interface differs",
           "paragraphs": [
-            "A Sportsnet subscriber reported that the service directed them to Google to cancel, but their Google account showed no subscriptions.",
-            "Google suggests finding the receipt to identify which account holds the subscription. Apple also suggests checking the card statement to identify the billing company when an Apple receipt is missing."
+            "A HeroUI Native issue reported that extra vertical padding made a shipped input taller than the approved Figma design.",
+            "Storybook visual tests compare rendered components with earlier screenshots. In a review against an approved design, designers can compare the same screen size and interaction state, then prioritize differences that affect readability or make a control harder to use."
           ],
           "sources": [
-            {"label": "Subscriber report", "url": "https://support.google.com/googleplay/thread/447167136/canceling-subscription-but-not-showing-in-subscription-panel?hl=en"},
-            {"label": "Google Play Help", "url": "https://support.google.com/googleplay/answer/9818348?hl=en"},
-            {"label": "Apple Support", "url": "https://support.apple.com/en-us/118428"}
+            {"label": "HeroUI Native mismatch report", "url": "https://github.com/heroui-inc/heroui-native/issues/403"},
+            {"label": "Storybook visual testing docs", "url": "https://storybook.js.org/docs/writing-tests/visual-testing/"}
           ]
         },
         {
           "heading": "Opportunity score",
           "show_score": true,
           "paragraphs": [
-            "The monthly search and AI volumes, six-month trend, and opportunity score were generated at random to illustrate the card."
+            "The monthly search and AI volumes, six-month trend, and opportunity score are illustrative. The requests below are written examples."
           ]
         }
       ]
