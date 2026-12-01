@@ -31,6 +31,104 @@
       ]
     },
     {
+      "title": "Finding trustworthy AI financial guidance",
+      "subtitle": "People want AI to help them understand their finances and plan for the future, but struggle to know whether its answers are accurate, suited to their situation, and based on reliable information.",
+      "illustrative": true,
+      "requests": [
+        {"query": "can I trust AI financial advice", "count": 162},
+        {"query": "how to check AI financial advice", "count": 214},
+        {"query": "AI financial planner for my budget", "count": 187},
+        {"query": "is AI investment advice reliable", "count": 253},
+        {"query": "how to verify AI answers about taxes", "count": 146},
+        {"query": "financial planning AI with reliable sources", "count": 198},
+        {"query": "AI suggested a savings plan for my family. How can I check if it fits our situation?", "count": 231}
+      ],
+      "search": "300K",
+      "ai_requests": "1.3M",
+      "history": {
+        "start_date": "2026-05-01",
+        "end_date": "2026-11-01",
+        "search": [180000, 200000, 220000, 240000, 260000, 280000],
+        "ai_requests": [580000, 700000, 820000, 940000, 1060000, 1180000]
+      },
+      "score": 7.5,
+      "details": [
+        {
+          "heading": "Where people get stuck",
+          "paragraphs": [
+            "People use AI to understand financial questions, but may struggle to tell whether an answer is correct or applies to their circumstances. In a 2026 U.S. survey, 35% of adults reported having used AI for financial information or guidance. Among those users, 21% reported later finding information incorrect or misleading, and 26% said information did not apply to their situation."
+          ],
+          "sources": [
+            {"label": "NEFE survey of AI and financial guidance", "url": "https://www.nefe.org/news/2026/11/asking-the-algorithm-consumer-use-of-ai-for-financial-advice.aspx"}
+          ]
+        },
+        {
+          "heading": "Demand and popularity",
+          "paragraphs": [
+            "The six-month U.S. totals for June–November 2026 are working guesses of 1.5 million traditional searches and 6 million AI requests across this problem and related financial questions. The individual monthly volumes, including November’s 300,000 and 1.3 million shown on the card, and the rising chart are illustrative allocations, not measured data. The example requests are written examples.",
+            "A separate third-party analysis estimated substantial AI use for finance questions, but does not measure demand for verifying financial AI advice. Another survey found 24% of consumers used generative AI for money management in the previous 12 months across May–September 2026, up from the prior eight-month average. Its September reading among AI users was below May’s."
+          ],
+          "sources": [
+            {"label": "Estimated AI question volumes", "url": "https://www.suffdigital.com/resources/data-studies/most-asked-ai-questions"},
+            {"label": "AI money management survey", "url": "https://www.pymnts.com/report/study/the-money-prompt-consumers-want-advice-without-giving-up-control/"}
+          ]
+        },
+        {
+          "heading": "Opportunity score",
+          "show_score": true,
+          "paragraphs": [
+            "This provisional score assesses a service that helps people check AI-generated financial guidance against reliable sources and their circumstances. It averages four subjective judgments: demand 8, momentum 8, repeat use 8, and room to improve on existing tools 6. The search figures and chart are illustrative, and willingness to pay and the extent of the remaining gap still need validation."
+          ],
+          "sources": [
+            {"label": "NEFE survey", "url": "https://www.nefe.org/news/2026/11/asking-the-algorithm-consumer-use-of-ai-for-financial-advice.aspx"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Matching implemented interfaces with design layouts",
+      "subtitle": "Product designers need to spot where the live interface differs from the approved design and decide which differences need fixing.",
+      "illustrative": true,
+      "requests": [
+        {"query": "compare a live website to a Figma design", "count": 174},
+        {"query": "how to check if a shipped UI matches the design", "count": 221},
+        {"query": "tool to highlight differences between a screenshot and a mockup", "count": 193},
+        {"query": "how to check spacing and typography in a live app", "count": 157},
+        {"query": "design QA checklist for desktop and mobile layouts", "count": 208},
+        {"query": "how to prioritize visual bugs after release", "count": 142},
+        {"query": "mobile checkout layout differs from Figma", "count": 185}
+      ],
+      "search": "44K",
+      "ai_requests": "27K",
+      "history": {
+        "start_date": "2026-05-01",
+        "end_date": "2026-11-01",
+        "search": [39000, 44000, 46000, 45000, 42000, 45000],
+        "ai_requests": [10000, 11000, 13000, 16000, 19000, 23000]
+      },
+      "score": 8.7,
+      "details": [
+        {
+          "heading": "Where the live interface differs",
+          "paragraphs": [
+            "A HeroUI Native issue reported that extra vertical padding made a shipped input taller than the approved Figma design.",
+            "Storybook visual tests compare rendered components with earlier screenshots. In a review against an approved design, designers can compare the same screen size and interaction state, then prioritize differences that affect readability or make a control harder to use."
+          ],
+          "sources": [
+            {"label": "HeroUI Native mismatch report", "url": "https://github.com/heroui-inc/heroui-native/issues/403"},
+            {"label": "Storybook visual testing docs", "url": "https://storybook.js.org/docs/writing-tests/visual-testing/"}
+          ]
+        },
+        {
+          "heading": "Opportunity score",
+          "show_score": true,
+          "paragraphs": [
+            "The monthly search and AI volumes, six-month trend, and opportunity score are illustrative. The requests below are written examples."
+          ]
+        }
+      ]
+    },
+    {
       "title": "Checking the status of a U.S. federal tax refund",
       "subtitle": "U.S. taxpayers struggle to tell whether the IRS has processed their return, why their refund is delayed, and what to do if the IRS says it sent the money but it hasn’t arrived.",
       "requests": [
@@ -73,103 +171,6 @@
           "sources": [
             {"label": "Refund timing and alerts", "url": "https://www.irs.gov/newsroom/tax-return-filed-here-are-ways-to-check-the-status-of-a-tax-refund"},
             {"label": "Update frequency", "url": "https://www.irs.gov/individuals/get-ready-to-file-your-taxes"}
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Matching implemented interfaces with design layouts",
-      "subtitle": "Product designers need to spot where the live interface differs from the approved design and decide which differences need fixing.",
-      "illustrative": true,
-      "requests": [
-        {"query": "compare a live website to a Figma design"},
-        {"query": "how to check if a shipped UI matches the design"},
-        {"query": "tool to highlight differences between a screenshot and a mockup"},
-        {"query": "how to check spacing and typography in a live app"},
-        {"query": "design QA checklist for desktop and mobile layouts"},
-        {"query": "how to prioritize visual bugs after release"},
-        {"query": "mobile checkout layout differs from Figma"}
-      ],
-      "search": "44K",
-      "ai_requests": "27K",
-      "history": {
-        "start_date": "2026-05-01",
-        "end_date": "2026-11-01",
-        "search": [39000, 44000, 46000, 45000, 42000, 45000],
-        "ai_requests": [10000, 11000, 13000, 16000, 19000, 23000]
-      },
-      "score": 8.7,
-      "details": [
-        {
-          "heading": "Where the live interface differs",
-          "paragraphs": [
-            "A HeroUI Native issue reported that extra vertical padding made a shipped input taller than the approved Figma design.",
-            "Storybook visual tests compare rendered components with earlier screenshots. In a review against an approved design, designers can compare the same screen size and interaction state, then prioritize differences that affect readability or make a control harder to use."
-          ],
-          "sources": [
-            {"label": "HeroUI Native mismatch report", "url": "https://github.com/heroui-inc/heroui-native/issues/403"},
-            {"label": "Storybook visual testing docs", "url": "https://storybook.js.org/docs/writing-tests/visual-testing/"}
-          ]
-        },
-        {
-          "heading": "Opportunity score",
-          "show_score": true,
-          "paragraphs": [
-            "The monthly search and AI volumes, six-month trend, and opportunity score are illustrative. The requests below are written examples."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Finding trustworthy AI financial guidance",
-      "subtitle": "People want AI to help them understand their finances and plan for the future, but struggle to know whether its answers are accurate, suited to their situation, and based on reliable information.",
-      "requests": [
-        {"query": "can I trust AI financial advice"},
-        {"query": "how to check AI financial advice"},
-        {"query": "AI financial planner for my budget"},
-        {"query": "is AI investment advice reliable"},
-        {"query": "how to verify AI answers about taxes"},
-        {"query": "financial planning AI with reliable sources"},
-        {"query": "AI suggested a savings plan for my family. How can I check if it fits our situation?"}
-      ],
-      "search": "300K",
-      "ai_requests": "1.3M",
-      "history": {
-        "start_date": "2026-05-01",
-        "end_date": "2026-11-01",
-        "search": [180000, 200000, 220000, 240000, 260000, 280000],
-        "ai_requests": [580000, 700000, 820000, 940000, 1060000, 1180000]
-      },
-      "score": 7.5,
-      "details": [
-        {
-          "heading": "Where people get stuck",
-          "paragraphs": [
-            "People use AI to understand financial questions, but may struggle to tell whether an answer is correct or applies to their circumstances. In a 2026 U.S. survey, 35% of adults reported having used AI for financial information or guidance. Among those users, 21% reported later finding information incorrect or misleading, and 26% said information did not apply to their situation."
-          ],
-          "sources": [
-            {"label": "NEFE survey of AI and financial guidance", "url": "https://www.nefe.org/news/2026/11/asking-the-algorithm-consumer-use-of-ai-for-financial-advice.aspx"}
-          ]
-        },
-        {
-          "heading": "Demand and popularity",
-          "paragraphs": [
-            "The six-month U.S. totals for June–November 2026 are working guesses of 1.5 million traditional searches and 6 million AI requests across this problem and related financial questions. The individual monthly volumes, including November’s 300,000 and 1.3 million shown on the card, and the rising chart are illustrative allocations, not measured data. The example requests are written examples.",
-            "A separate third-party analysis estimated substantial AI use for finance questions, but does not measure demand for verifying financial AI advice. Another survey found 24% of consumers used generative AI for money management in the previous 12 months across May–September 2026, up from the prior eight-month average. Its September reading among AI users was below May’s."
-          ],
-          "sources": [
-            {"label": "Estimated AI question volumes", "url": "https://www.suffdigital.com/resources/data-studies/most-asked-ai-questions"},
-            {"label": "AI money management survey", "url": "https://www.pymnts.com/report/study/the-money-prompt-consumers-want-advice-without-giving-up-control/"}
-          ]
-        },
-        {
-          "heading": "Opportunity score",
-          "show_score": true,
-          "paragraphs": [
-            "This provisional score assesses a service that helps people check AI-generated financial guidance against reliable sources and their circumstances. It averages four subjective judgments: demand 8, momentum 8, repeat use 8, and room to improve on existing tools 6. The search figures and chart are illustrative, and willingness to pay and the extent of the remaining gap still need validation."
-          ],
-          "sources": [
-            {"label": "NEFE survey", "url": "https://www.nefe.org/news/2026/11/asking-the-algorithm-consumer-use-of-ai-for-financial-advice.aspx"}
           ]
         }
       ]

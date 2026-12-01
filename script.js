@@ -91,7 +91,7 @@ function renderCard(template, entry, index) {
   heading.textContent = entry.title;
   card.setAttribute('aria-labelledby', heading.id);
   const caseLabel = `Case #${index + 1}`;
-  card.querySelector('.case-label').textContent = entry.illustrative ? `${caseLabel} · Illustrative figures` : caseLabel;
+  card.querySelector('.case-label').textContent = caseLabel;
   card.querySelector('.problem-result p').textContent = entry.subtitle;
   for (const field of ['search', 'ai_requests']) {
     card.querySelector(`[data-field="${field}"]`).textContent = compactCount.format(readCount(entry[field]));
