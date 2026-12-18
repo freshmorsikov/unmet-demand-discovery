@@ -1,4 +1,4 @@
-# Unmet Demand Discovery — landing page plan
+# Unmet Demand Discovery: landing page plan
 
 ## Purpose and positioning
 
@@ -127,7 +127,7 @@ Add and update records in [cases.json](cases.json). The [problem card guide](doc
 
 **Copy:** A problem can be frequently mentioned without being urgent, and existing products do not necessarily solve it well. Review the signals together before deciding what to investigate.
 
-**Possible dimensions — include only those supported by actual data**
+**Possible dimensions: include only those supported by actual data**
 - **Reach:** What relevant searches or other signals were observed?
 - **Intensity:** What consequences or frustrations do people describe?
 - **Momentum:** Are comparable signals increasing, stable, or declining?

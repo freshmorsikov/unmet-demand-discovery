@@ -8,6 +8,21 @@ button { font: inherit; }
 h1 { margin: 0; font-size: clamp(3.5rem, 7vw, 7rem); font-weight: 650; line-height: 1.02; letter-spacing: -.04em; }
 h1 span { color: #d99f00; }
 .hero-content > p { max-width: 46rem; margin: 1.5rem auto 0; color: #686e68; font-size: clamp(1.125rem, 1.65vw, 1.3125rem); line-height: 1.52; }
+.demand-discovery { padding: clamp(4rem, 9vh, 7rem) clamp(1rem, 4vw, 3rem); }
+.demand-discovery-content { width: min(100%, 84rem); margin: 0 auto; }
+.demand-discovery h2 { margin: 0; font-size: clamp(3rem, 6vw, 5.5rem); font-weight: 650; line-height: 1.02; letter-spacing: -.04em; }
+.demand-intro { max-width: 45rem; margin: 1.5rem 0 0; color: #686e68; font-size: clamp(1.125rem, 1.65vw, 1.3125rem); line-height: 1.52; }
+.demand-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.demand-card { min-width: 0; display: flex; flex-direction: column; min-height: 18rem; padding: clamp(1.5rem, 2.5vw, 2.25rem); border-radius: .5rem; background: #e8f1fd; }
+.demand-card-shift { background: #ede7f8; }
+.demand-number { margin: 0; font-size: clamp(4.5rem, 7.5vw, 7rem); font-weight: 700; line-height: .95; letter-spacing: -.06em; }
+.demand-unit { max-width: 20rem; margin: 1rem 0 0; font-size: 1.125rem; line-height: 1.45; }
+.demand-query { margin: auto 0 0; padding-top: 2rem; color: #454b43; font-size: 1rem; line-height: 1.5; }
+.demand-query a { color: inherit; font-size: .85rem; text-decoration-color: #9ca39a; text-underline-offset: .2em; }
+@media (max-width: 760px) {
+  .demand-cards { grid-template-columns: 1fr; }
+  .demand-card { min-height: 15rem; }
+}
 .use-cases {
   min-height: 100svh;
   display: grid;
