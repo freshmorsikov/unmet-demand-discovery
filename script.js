@@ -184,20 +184,8 @@ function renderCarousel(cases, activeIndex) {
     }
   });
 
-  function showFinal() {
-    demo.classList.remove('analyzing');
-    demo.classList.add('finished');
-    deck.hidden = false;
-  }
-  reducedMotion.addEventListener('change', () => {
-    if (reducedMotion.matches) showFinal();
-    playQueries();
-  });
-  if (reducedMotion.matches) showFinal();
-  else {
-    demo.classList.add('analyzing');
-    setTimeout(showFinal, 1000);
-  }
+  deck.hidden = false;
+  reducedMotion.addEventListener('change', playQueries);
   playQueries();
 }
 

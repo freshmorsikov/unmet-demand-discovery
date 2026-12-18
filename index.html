@@ -6,8 +6,8 @@
   <meta name="description" content="Discover unmet demand and find problems worth solving.">
   <title>Worth solving</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=41">
-  <script src="script.js?v=18" defer></script>
+  <link rel="stylesheet" href="styles.css?v=46">
+  <script src="script.js?v=19" defer></script>
 </head>
 <body>
   <main>
@@ -24,7 +24,6 @@
         <div class="demo-stage" aria-hidden="true" hidden>
           <div class="search-phase">
             <div class="search-box"><span class="search-label"></span><span class="search-text"></span><span class="cursor"></span><span class="search-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg></span></div>
-            <div class="requests-wrap"><div class="analysis-loader"><span class="spinner"></span><span>Analyzing related searches<span class="loading-dots">...</span></span></div></div>
           </div>
         </div>
         <div class="case-deck" hidden>
@@ -36,6 +35,77 @@
           </button>
           <p class="sr-only" role="status" id="case-status"></p>
           <div class="case-viewport" id="case-viewport"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="use-cases" id="use-cases" aria-labelledby="use-cases-title">
+      <div class="use-cases-content">
+        <h2 id="use-cases-title">Use cases</h2>
+        <div class="use-case-rows">
+          <article class="use-case-row">
+            <div class="use-case-copy">
+              <h3>Find new product ideas</h3>
+              <ul>
+                <li>Explore the different ways people describe the same problem.</li>
+                <li>See which workarounds they rely on today.</li>
+                <li>Pick a problem to investigate with potential users.</li>
+              </ul>
+            </div>
+            <div class="use-case-preview">
+              <div class="preview-sheet">
+                <p class="preview-label">What people are looking for</p>
+                <ul class="preview-queries">
+                  <li>How do I search screenshots by text?</li>
+                  <li>How do I find an old screenshot?</li>
+                  <li>How can I organize my screenshots?</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="use-case-row">
+            <div class="use-case-copy">
+              <h3>Choose what to improve next</h3>
+              <ul>
+                <li>Compare the problems your product could address.</li>
+                <li>Check each one against feedback from your customers.</li>
+                <li>Decide which improvement to prototype first.</li>
+              </ul>
+            </div>
+            <div class="use-case-preview">
+              <div class="preview-sheet">
+                <table class="preview-options">
+                  <caption>Ways to improve a photo management app</caption>
+                  <thead><tr><th scope="col">User need</th><th scope="col">Possible improvement</th></tr></thead>
+                  <tbody>
+                    <tr><td>Find a receipt</td><td>Search text in screenshots</td></tr>
+                    <tr><td>Group related images</td><td>Suggest albums</td></tr>
+                    <tr><td>Clear old copies</td><td>Review duplicates</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </article>
+          <article class="use-case-row">
+            <div class="use-case-copy">
+              <h3>Test product hypotheses faster</h3>
+              <ul>
+                <li>Look for evidence that supports or challenges your idea.</li>
+                <li>Identify the assumption you still need to test.</li>
+                <li>Choose an experiment that could change your decision.</li>
+              </ul>
+            </div>
+            <div class="use-case-preview">
+              <div class="preview-sheet">
+                <dl class="preview-test">
+                  <dt>Hypothesis</dt>
+                  <dd>People can find a saved receipt faster by searching for the store name.</dd>
+                  <dt>How to test it</dt>
+                  <dd>Time a receipt lookup with scrolling and with text search. Compare successful finds and time spent.</dd>
+                </dl>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
