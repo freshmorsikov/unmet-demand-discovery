@@ -6,18 +6,29 @@
   <meta name="description" content="Discover unmet demand and find problems worth solving.">
   <title>Worth solving</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=50">
+  <link rel="stylesheet" href="styles.css?v=55">
   <script src="script.js?v=19" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="site-brand" href="#overview">Worth solving<span aria-hidden="true">.</span></a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#demand">AI &amp; search</a>
+        <a href="#use-cases">Use cases</a>
+      </div>
+      <a class="nav-action" href="#examples">Get early access</a>
+    </nav>
+  </header>
   <main>
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" id="overview" aria-labelledby="hero-title">
       <div class="hero-content">
         <h1 id="hero-title">Find problems<br>worth <span>solving</span></h1>
         <p>Discover what people struggle with, see where existing solutions fall short, and assess how much demand there is for something better.</p>
       </div>
 
-      <div class="demo" aria-label="Search-to-opportunity demonstration">
+      <div class="demo" id="examples" aria-label="Search-to-opportunity demonstration">
         <p class="sr-only">Each case groups example requests around a shared problem.</p>
         <p class="case-message" role="status" hidden></p>
         <noscript>Enable JavaScript to view the cases.</noscript>
@@ -39,9 +50,9 @@
       </div>
     </section>
 
-    <section class="demand-discovery" aria-labelledby="demand-discovery-title">
+    <section class="demand-discovery" id="demand" aria-labelledby="demand-discovery-title">
       <div class="demand-discovery-content">
-        <h2 id="demand-discovery-title">Demand is moving<br>beyond keywords</h2>
+        <h2 id="demand-discovery-title">From keywords to<br>AI conversations</h2>
         <p class="demand-intro">People are bringing their questions to AI and describing their needs in more detail. Track AI requests and traditional search together to see more of the demand for a problem.</p>
         <div class="demand-cards">
           <article class="demand-card demand-card-search">

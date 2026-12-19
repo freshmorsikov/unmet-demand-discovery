@@ -3,12 +3,29 @@
 [hidden] { display: none !important; }
 body { margin: 0; }
 button { font: inherit; }
+.site-header { position: sticky; top: 0; z-index: 10; padding: 1.25rem clamp(1rem, 4vw, 3rem); background: #fff; }
+#overview, #examples, #demand, #use-cases { scroll-margin-top: 6rem; }
+.site-nav { width: min(100%, 84rem); margin: 0 auto; display: flex; align-items: center; gap: clamp(2.5rem, 4vw, 4rem); }
+.site-nav a { text-decoration: none; }
+.site-brand { color: #171817; font-size: 1.15rem; font-weight: 750; letter-spacing: -.04em; white-space: nowrap; }
+.site-brand span { color: #d99f00; }
+.nav-links { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-left: auto; }
+.nav-links a { color: #525b50; font-size: .9rem; font-weight: 600; white-space: nowrap; }
+.nav-links a:hover { color: #171817; }
+.nav-action { display: inline-flex; align-items: center; gap: .75rem; padding: .8rem 1.1rem; border-radius: 999px; background: #171817; color: #fff; font-size: .875rem; font-weight: 650; white-space: nowrap; }
+.nav-action:hover { background: #454d43; }
+@media (max-width: 600px) {
+  #overview, #examples, #demand, #use-cases { scroll-margin-top: 9rem; }
+  .site-nav { flex-wrap: wrap; gap: 1rem; }
+  .nav-action { margin-left: auto; }
+  .nav-links { order: 3; width: 100%; justify-content: flex-start; margin: 0; gap: 1.5rem; }
+}
 .hero { min-height: 100svh; display: flex; flex-direction: column; align-items: center; padding: clamp(3rem, 8vh, 6rem) 1.5rem 2rem; }
 .hero-content { max-width: 58rem; text-align: center; }
 h1 { margin: 0; font-size: clamp(3.5rem, 7vw, 7rem); font-weight: 650; line-height: 1.02; letter-spacing: -.04em; }
 h1 span { color: #d99f00; }
 .hero-content > p { max-width: 46rem; margin: 1.5rem auto 0; color: #686e68; font-size: clamp(1.125rem, 1.65vw, 1.3125rem); line-height: 1.52; }
-.demand-discovery { padding: clamp(4rem, 9vh, 7rem) clamp(1rem, 4vw, 3rem); }
+.demand-discovery { min-height: 100svh; display: grid; align-items: center; padding: clamp(4rem, 9vh, 7rem) clamp(1rem, 4vw, 3rem); }
 .demand-discovery-content { width: min(100%, 84rem); margin: 0 auto; }
 .demand-discovery h2 { margin: 0; font-size: clamp(3rem, 6vw, 5.5rem); font-weight: 650; line-height: 1.02; letter-spacing: -.04em; }
 .demand-intro { max-width: 45rem; margin: 1.5rem 0 0; color: #686e68; font-size: clamp(1.125rem, 1.65vw, 1.3125rem); line-height: 1.52; }
