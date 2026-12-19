@@ -260,4 +260,32 @@ async function start() {
   }
 }
 
+const earlyAccessForm = document.querySelector('.early-access-form');
+if (earlyAccessForm) {
+  const email = earlyAccessForm.querySelector('input[type="email"]');
+  const button = earlyAccessForm.querySelector('button');
+  const hint = document.querySelector('#early-access-hint');
+
+  earlyAccessForm.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!email.checkValidity()) {
+      hint.textContent = email.validity.valueMissing
+        ? 'Please enter your email address.'
+        : 'Please enter a valid email address.';
+      email.setAttribute('aria-invalid', 'true');
+      email.focus();
+      return;
+    }
+    hint.textContent = '';
+    email.removeAttribute('aria-invalid');
+    email.disabled = true;
+    button.disabled = true;
+    button.textContent = 'Done';
+  });
+  email.addEventListener('input', () => {
+    hint.textContent = '';
+    email.removeAttribute('aria-invalid');
+  });
+}
+
 start();

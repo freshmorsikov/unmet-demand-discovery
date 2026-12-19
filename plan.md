@@ -165,19 +165,27 @@ Add and update records in [cases.json](cases.json). The [problem card guide](doc
 - Accessible accordion or plainly displayed answers. Support keyboard use and visible focus.
 - Keep answers specific and honest; do not use FAQ copy to imply features that do not exist.
 
-### 10. Final call to action and footer
+### 10. Early access and footer
 
-**Final CTA**
-- Heading: **Find your next problem to investigate**.
-- Copy: Explore unmet needs and see the evidence behind each opportunity.
-- Button: **Explore opportunities**, or the actual available next step.
+**Early-access section**
+- Place this section after Use cases, as the final call to action.
+- Heading: **Stay ahead of your competitors**.
+- Copy: **Get early access to discover the problems people face and turn unmet needs into your next big idea.**
+- Include a clearly labeled email field with the placeholder **Enter your email** and a **Get early access** button.
+- Point the navigation's **Get early access** link to this section.
+
+**Appearance and behavior**
+- Give the section a distinct, restrained background, generous spacing, and a centered heading and form that match the existing page.
+- Place the email field and button side by side on wider screens and stack them on mobile.
+- Use an email input with an accessible label, required-field and email validation, and visible keyboard focus.
+- Connect the form to a real signup service or endpoint before accepting submissions. Show a clear success message or an actionable error; do not claim a visitor has joined the list if the signup has not succeeded.
+- Confirm the signup destination and what visitors should expect after joining before launch.
 
 **Footer**
 - Product name; links to relevant contact, privacy, and terms pages when available.
 - Include only links and company information that exist and are accurate.
 
 **Appearance**
-- Give the final CTA a visually distinct but restrained background and generous spacing.
 - Keep the footer quiet and functional.
 
 ## Design direction

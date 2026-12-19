@@ -6,8 +6,8 @@
   <meta name="description" content="Discover unmet demand and find problems worth solving.">
   <title>Worth solving</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=55">
-  <script src="script.js?v=19" defer></script>
+  <link rel="stylesheet" href="styles.css?v=60">
+  <script src="script.js?v=20" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -18,7 +18,7 @@
         <a href="#demand">AI &amp; search</a>
         <a href="#use-cases">Use cases</a>
       </div>
-      <a class="nav-action" href="#examples">Get early access</a>
+      <a class="nav-action" href="#early-access">Get early access</a>
     </nav>
   </header>
   <main>
@@ -142,6 +142,21 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="early-access" id="early-access" aria-labelledby="early-access-title">
+      <div class="early-access-content">
+        <h2 id="early-access-title">Stay ahead of your competitors</h2>
+        <p>Get early access to discover the problems people face<br>and turn unmet needs into your next big idea.</p>
+        <form class="early-access-form" novalidate>
+          <div class="early-access-field">
+            <label class="sr-only" for="early-access-email">Email address</label>
+            <input id="early-access-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required aria-describedby="early-access-hint">
+            <p class="early-access-hint" id="early-access-hint" role="status" aria-live="polite"></p>
+          </div>
+          <button type="submit">Get early access</button>
+        </form>
       </div>
     </section>
   </main>
